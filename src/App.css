@@ -36,3 +36,12 @@
     transform: rotate(360deg);
   }
 }
+
+/* Custom Fonts */
+
+@font-face {
+  font-family: Mogra;
+  src: url("../public/fonts/Mogra-Regular.ttf");
+}
+
+/* ====== Custom Fonts ===== */
